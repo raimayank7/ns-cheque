@@ -1,0 +1,33 @@
+/* "Print many cheques" on cheque.niveshsahayak.in (chqbulk.js, byof2-cheque 28 Nov 2026) */
+.cq{margin:18px 0;padding:16px;border:1px solid var(--line);border-radius:12px;background:var(--surface);min-width:0}
+.cq h2{margin:0 0 6px}
+.cq .bk-steps{margin:6px 0 10px;padding-inline-start:1.3em;font-size:.92rem}
+.cq .bk-drop{display:flex;flex-direction:column;align-items:center;gap:6px;text-align:center;border:2px dashed var(--line);border-radius:10px;padding:18px 12px;background:var(--surface2);cursor:pointer}
+.cq .bk-drop:hover,.cq .bk-drop:focus-visible,.cq .bk-drop.on{border-color:var(--accent);outline:none}
+.cq .row{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:8px 0}
+.cq-opts,.cq-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:8px 12px;margin:12px 0}
+.cq-opts label,.cq-grid label{display:flex;flex-direction:column;gap:3px;font-size:.85rem;font-weight:600;min-width:0}
+.cq-opts input,.cq-opts select,.cq-grid input,.cq-grid select{width:100%;min-width:0;box-sizing:border-box}
+.cq .bk-priv{font-size:.85rem;color:var(--soft);margin:6px 0}
+.cq .bk-sum{margin:10px 0}
+.cq .note{padding:10px 12px;border-radius:8px;background:var(--surface2);margin:8px 0}
+.cq .bad-note{border-inline-start:4px solid var(--bad)}
+.cq .tbl-wrap{overflow-x:auto;max-width:100%}
+.cq-tb{width:100%;min-width:760px;border-collapse:collapse;font-size:.85rem}
+.cq-tb th,.cq-tb td{padding:5px 6px;border-bottom:1px solid var(--line);text-align:start;vertical-align:top}
+.cq-tb td.n{text-align:end;white-space:nowrap}.cq-tb small{display:block;color:var(--soft)}
+.cq-tb tr.cq-bad td:nth-child(2){color:var(--bad);font-weight:700}
+.cq-tb tr.cq-warn td:nth-child(2){font-weight:700}
+.cq-why,.cq-warn{display:block;font-size:.8rem}.cq-why{color:var(--bad)}.cq-warn{color:var(--soft)}.cq-warn::before{content:"! "}
+.cq-only{display:inline-flex;gap:6px;align-items:center;font-size:.85rem}
+.cq-lay,.cq-reg{margin:12px 0 0;border-top:1px solid var(--line);padding-top:10px}
+.cq-lay summary,.cq-reg summary{cursor:pointer;font-weight:700;padding:6px 0}
+.cq-ft{border-collapse:collapse;font-size:.85rem}.cq-ft th,.cq-ft td{padding:3px 6px;text-align:start}.cq-ft input{width:5.5em}
+.cq-prev{margin:10px 0;max-width:100%;overflow:hidden}
+.cq-scale{overflow:hidden;border:1px solid var(--line);border-radius:6px;background:#fff}
+.cq-leaf{position:relative;box-sizing:border-box;overflow:hidden;color:#000;background:#fff;font-family:Arial,Helvetica,sans-serif;line-height:1}
+.cq-leaf>span{position:absolute;white-space:nowrap}.cq-f{font-weight:700;font-size:1.1em}.cq-db{text-align:center;font-weight:700}
+.cq-strike{height:0;border-top:.35mm solid #000;margin-top:.55em}
+.cq-acp{display:flex;flex-direction:column;align-items:center;transform:rotate(-30deg);transform-origin:0 100%;font-size:.75em}.cq-acp i{display:block;width:30mm;border-top:.3mm solid #000}.cq-acp b{padding:.6mm 0}
+.cq-test{outline:.2mm dashed #999}.cq-test .cq-t,.cq-test .cq-db{outline:.15mm dotted #c00;min-height:1em}.cq-lbl{font-size:6pt;color:#666}
+@media print{.cq{display:none}}

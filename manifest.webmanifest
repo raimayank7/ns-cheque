@@ -2,7 +2,7 @@
  "id": "/",
  "name": "Nivesh Sahayak Cheques",
  "short_name": "NS Cheques",
- "description": "Free cheque register: cheques received and given, post-dated cheques and bounces",
+ "description": "Free cheque register and bulk cheque printing from Excel or Tally: cheques received and given, post-dated cheques and bounces",
  "start_url": "/",
  "scope": "/",
  "display": "standalone",
